@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Portfolio</a>
+           <ul class="nav-menu" id="navMenu">
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./page/about.html">About</a></li>
+                <li><a href="./page/skills.html">Skills</a></li>
+                <li><a href="./page/experience.html">Experience</a></li>
+                <li><a href="./page/projects.html">Projects</a></li>
+                <li><a href="./page/blog.html">Blog</a></li> <!-- TAMBAHKAN INI -->
+                <li><a href="./page/contact.html">Contact</a></li>
+            </ul>
+            <div class="language-switch">
+                <button onclick="toggleDropdown()">🌐 ID</button>
+                    <ul id="lang-menu" style="display:none">
+                        <li><a href="/en">🇺🇸 EN</a></li>
+                        <li><a href="/id">🇮🇩 ID</a></li>
+                </ul>
+            </div>
+
+            <div class="user-dropdown">
+                <div class="user-icon" onclick="toggleUserMenu()">
+                    <img src="./assets/img/me.jpg" alt="User">
+                </div>
+
+                <ul class="user-menu" id="userMenu">
+                    <li><a href="./page/login.html">Login</a></li>
+                    <li><a href="./page/register.html">Register</a></li>
+                </ul>
+            </div>
+            
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Eureka Noor Royan Abdurrahman Akram</h1>
+            <p class="hero-subtitle">Multidisciplinary Student with a Passion for Ethical Technology</p>
+            <p class="hero-description">A 10th grade Software Engineering student passionate about robotics, AI, IoT, and ethical technology. Who continuously learning and building innovative solutions that combine hardware and software for a more responsible future.</p>
+            <a href="#projects" class="btn">View Work</a>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">Professional Background & Expertise</p>
+        <div class="about-content">
+            <div class="about-image">
+                <img src="assets/img/me.jpg" alt="profile"/>
+            </div>
+            <div class="about-text">
+                <p>I am a dedicated Student with a lot track record in designing and implementing enterprise-level Robot Projects. My expertise spans across Robotics Field, IoT and Machine learning.</p>
+                <p>Throughout my career, I have collaborated with cross-functional teams to deliver innovative solutions that drive business growth and enhance user experiences. My approach combines technical excellence with strategic thinking to solve complex challenges.</p>
+                <p>I am passionate about make innovaation stuff and continuously expanding my technical knowledge to stay at the forefront of industry developments.</p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <div class="stat-number">2+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">8+</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">10+</div>
+                        <div class="stat-label">Certifications</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section class="skills" id="skills">
+  <div class="skills-container">
+    <h2 class="section-title">Technical Skills</h2>
+    <p class="section-subtitle">Multidisciplinary Expertise & Technologies</p>
+    <div class="skills-grid">
+
+      <div class="skill-category">
+        <h3>Robotics & Embedded Systems</h3>
+        <div class="skill-item"><div class="skill-header"><span class="skill-name">C++ (Arduino)</span><span class="skill-percentage">40%</span></div><div class="skill-bar"><div class="skill-progress" data-progress="40" style="width: 0%"></div></div></div>
+        <div class="skill-item"><div class="skill-header"><span class="skill-name">MicroPython</span><span class="skill-percentage">35%</span></div><div class="skill-bar"><div class="skill-progress" data-progress="35" style="width: 0%"></div></div></div>
+        <div class="skill-item"><div class="skill-header"><span class="skill-name">Elektronik & Sensor Aktuator</span><span class="skill-percentage">80%</span></div><div class="skill-bar"><div class="skill-progress" data-progress="80" style="width: 0%"></div></div></div>
+        <div class="skill-item"><div class="skill-header"><span class="skill-name">3D Design (CAD)</span><span class="skill-percentage">65%</span></div><div class="skill-bar"><div class="skill-progress" data-progress="65" style="width: 0%"></div></div></div>
+      </div>
+
+      <div class="skill-category">
+        <h3>IoT & Communication Protocols</h3>
+        <div class="skill-item"><div class="skill-header"><span class="skill-name">HTTP</span><span class="skill-percentage">40%</span></div><div class="skill-bar"><div class="skill-progress" data-progress="40" style="width: 0%"></div></div></div>
+                <div class="skill-item"><div class="skill-header"><span class="skill-name">MQTT</span><span class="skill-percentage">70%</span></div><div class="skill-bar"><div class="skill-progress" data-progress="70" style="width: 0%"></div></div></div>
+        <div class="skill-item"><div class="skill-header"><span class="skill-name">Serial & RF Communication</span><span class="skill-percentage">75%</span></div><div class="skill-bar"><div class="skill-progress" data-progress="75" style="width: 0%"></div></div></div>
+        <div class="skill-item"><div class="skill-header"><span class="skill-name">REST API Integration</span><span class="skill-percentage">40%</span></div><div class="skill-bar"><div class="skill-progress" data-progress="40" style="width: 0%"></div></div></div>
+      </div>
+
+      <div class="skill-category">
+        <h3>Computer Vision & Machine Learning</h3>
+        <div class="skill-item"><div class="skill-header"><span class="skill-name">YOLO Object Detection</span><span class="skill-percentage">50%</span></div><div class="skill-bar"><div class="skill-progress" data-progress="50" style="width: 0%"></div></div></div>
+        <div class="skill-item"><div class="skill-header"><span class="skill-name">CNN (Convolutional Neural Networks)</span><span class="skill-percentage">25%</span></div><div class="skill-bar"><div class="skill-progress" data-progress="25" style="width: 0%"></div></div></div>
+        <div class="skill-item"><div class="skill-header"><span class="skill-name">Python for ML</span><span class="skill-percentage">35%</span></div><div class="skill-bar"><div class="skill-progress" data-progress="35" style="width: 0%"></div></div></div>
+        <div class="skill-item"><div class="skill-header"><span class="skill-name">Model Classification & Regression</span><span class="skill-percentage">30%</span></div><div class="skill-bar"><div class="skill-progress" data-progress="30" style="width: 0%"></div></div></div>
+      </div>
+
+      <div class="skill-category">
+        <h3>Web Development</h3>
+        <div class="skill-item"><div class="skill-header"><span class="skill-name">HTML & CSS</span><span class="skill-percentage">60%</span></div><div class="skill-bar"><div class="skill-progress" data-progress="60" style="width: 0%"></div></div></div>
+        <div class="skill-item"><div class="skill-header"><span class="skill-name">JavaScript</span><span class="skill-percentage">20%</span></div><div class="skill-bar"><div class="skill-progress" data-progress="20" style="width: 0%"></div></div></div>
+        <div class="skill-item"><div class="skill-header"><span class="skill-name">Flask</span><span class="skill-percentage">30%</span></div><div class="skill-bar"><div class="skill-progress" data-progress="30" style="width: 0%"></div></div></div>
+        <div class="skill-item"><div class="skill-header"><span class="skill-name">MySQL</span><span class="skill-percentage">50%</span></div><div class="skill-bar"><div class="skill-progress" data-progress="50" style="width: 0%"></div></div></div>
+      </div>
+
+      <div class="skill-category">
+        <h3>Tools & Design Platforms</h3>
+        <div class="skill-item"><div class="skill-header"><span class="skill-name">Git & Version Control</span><span class="skill-percentage">60%</span></div><div class="skill-bar"><div class="skill-progress" data-progress="60" style="width: 0%"></div></div></div>
+        <div class="skill-item"><div class="skill-header"><span class="skill-name">Postman</span><span class="skill-percentage">40%</span></div><div class="skill-bar"><div class="skill-progress" data-progress="40" style="width: 0%"></div></div></div>
+        <div class="skill-item"><div class="skill-header"><span class="skill-name">Figma</span><span class="skill-percentage">50%</span></div><div class="skill-bar"><div class="skill-progress" data-progress="50" style="width: 0%"></div></div></div>
+        <div class="skill-item"><div class="skill-header"><span class="skill-name">Fritzing</span><span class="skill-percentage">85%</span></div><div class="skill-bar"><div class="skill-progress" data-progress="85" style="width: 0%"></div></div></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <section class="projects" id="projects">
+        <div class="projects-container">
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">Selected Works & Case Studies</p>
+            <div class="projects-carousel-container">
+                <button class="carousel-btn left" onclick="scrollProjects('left')">◀</button>
+                    <div class="projects-carousel" id="projectsCarousel">
+                        <div class="project-card">
+                            <div class="project-image">
+                                <img src="assets/img/Hidro.jpg" alt="Hidro-Thumbnail"/>
+                            </div>
+                            <div class="project-info">
+                                <div class="project-category">Agriculture</div>
+                                <h3>HIDRO - Plant Diseases Detection Robot</h3>
+                                <p>Scalable e-commerce platform with advanced search capabilities, payment integration, and inventory management. Supports over 100,000 daily transactions.</p>
+                                <a href="#" class="project-link" onclick="event.preventDefault(); openModal(1)">View Details</a>
+                                <a href="#" class="project-link">Live Demo</a>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-image">
+                                <img src="assets/img/autigaze.png" alt="AutiGaze-Thumbnail"/>
+                            </div>
+                            <div class="project-info">
+                                <div class="project-category">Healthcare</div>
+                                <h3>AutiGaze - Autism Spectrum Disorder Detection</h3>
+                                <p>HIPAA-compliant electronic health records system with secure data encryption, appointment scheduling, and telemedicine integration.</p>
+                                <a href="#" class="project-link">View Details</a>
+                                <a href="#" class="project-link">Live Demo</a>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-image">
+                                <img src="assets/img/cubin.jpg" alt="cubin-Thumbnail"/>
+                            </div>
+                            <div class="project-info">
+                                <div class="project-category">Waste management</div>
+                                <h3>CUBIN - Smart Automatic Seperating Wastebin</h3>
+                                <p>Real-time data visualization platform with customizable widgets, automated reports, and predictive analytics powered by machine learning.</p>
+                                <a href="#" class="project-link">View Details</a>
+                                <a href="#" class="project-link">Live Demo</a>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-image">
+                                <img src="assets/img/drowsinnes.png" alt="Driver-Drowsiness-Thumbnail"/>
+                            </div>
+                            <div class="project-info">
+                                <div class="project-category">Safety & Transportation Technology</div>
+                                <h3>Driver Drowsiness Detection System</h3>
+                                <p>HIPAA-compliant electronic health records system with secure data encryption, appointment scheduling, and telemedicine integration.</p>
+                                <a href="#" class="project-link">View Details</a>
+                                <a href="#" class="project-link">Live Demo</a>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-image">
+                                <img src="assets/img/trash.png" alt="Cleaning-Robot-Thumbnail"/>
+                            </div>
+                            <div class="project-info">
+                                <div class="project-category">Waste management</div>
+                                <h3>Autonomous Cleaning Robot with Mobile Trash Bin</h3>
+                                <p>HIPAA-compliant electronic health records system with secure data encryption, appointment scheduling, and telemedicine integration.</p>
+                                <a href="#" class="project-link">View Details</a>
+                                <a href="#" class="project-link">Live Demo</a>
+                            </div>
+                        </div>
+                    </div>
+                <button class="carousel-btn right" onclick="scrollProjects('right')">▶</button>
+            </div>
+            <div class="projects-view-all">
+                <a href="./page/projects.html" class="btn-view-all">
+                    View All Projects
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+<section class="blog" id="blog">
+    <div class="blog-container">
+        <h2 class="section-title">Blog & Stories</h2>
+        <p class="section-subtitle">Personal Experiences & Life Achievements</p>
+        
+        <div class="blog-carousel-container">
+            <button class="blog-carousel-btn left" onclick="scrollBlog('left')">◀</button>
+            
+            <div class="blog-carousel" id="blogCarousel">
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="assets/img/win1.jpg" alt="Blog Post 1">
+                        <div class="blog-date">15 Nov 2025</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-category">Achievement</div>
+                        <h3 class="blog-title">Winning My First Competition</h3>
+                        <p class="blog-excerpt">An incredible journey of building an Inovate Idea On Minecraft Education With Python code comepting with other students.</p>
+                        <a href="#" class="blog-read-more" onclick="event.preventDefault(); openBlogModal(1)">Read More →</a>
+                    </div>
+                </article>
+
+                <!-- Blog Card 2 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="assets/img/firstrobotic.jpg" alt="Blog Post 2">
+                        <div class="blog-date">20 Oct 2025</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-category">Learning Journey</div>
+                        <h3 class="blog-title">My Journey into Robotics</h3>
+                        <p class="blog-excerpt">Start The Journey on the robotics when the Lecturer From Universitas Pendidikan Indonesia Come and give us an education.</p>
+                        <a href="#" class="blog-read-more" onclick="event.preventDefault(); openBlogModal(3)">Read More →</a>
+                    </div>
+                </article>
+
+                <!-- Blog Card 3 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="assets/img/smpn53.jpg" alt="Blog Post 3">
+                        <div class="blog-date">05 Oct 2025</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-category">Experience</div>
+                        <h3 class="blog-title">Invited to Robotics Showcase with BBGP Jabar</h3>
+                        <p class="blog-excerpt">Get invited To give other student a education about Smart Agriculture System.</p>
+                        <a href="#" class="blog-read-more" onclick="event.preventDefault(); openBlogModal(4)">Read More →</a>
+                    </div>
+                </article>
+
+                <!-- Blog Card 4 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="assets/img/sithitb.jpg" alt="Blog Post 4">
+                        <div class="blog-date">01 Sep 2025</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-category">Experience</div>
+                        <h3 class="blog-title">Discussing Environmental Technology with ITB</h3>
+                        <p class="blog-excerpt">My strategies for managing time between academic responsibilities and personal projects.</p>
+                        <a href="#" class="blog-read-more" onclick="event.preventDefault(); openBlogModal(6)">Read More →</a>
+                    </div>
+                </article>
+
+                
+            </div>
+            
+            <button class="blog-carousel-btn right" onclick="scrollBlog('right')">▶</button>
+        </div>
+
+        <div class="blog-view-all">
+            <a href="./page/blog.html" class="btn-view-all">
+                View All Posts
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+            </a>
+        </div>
+    </div>
+</section>
+
+    <div class="modal blog-modal" id="blogModal">
+        <div class="modal-overlay" onclick="closeBlogModal()"></div>
+        <div class="modal-content blog-modal-content">
+            <button class="modal-close" onclick="closeBlogModal()">&times;</button>
+            <div class="blog-modal-body">
+                <div class="blog-modal-header">
+                    <div class="blog-modal-category" id="blogModalCategory"></div>
+                    <h1 id="blogModalTitle"></h1>
+                    <div class="blog-modal-meta">
+                        <span class="blog-modal-date" id="blogModalDate"></span>
+                        <span class="blog-modal-reading-time" id="blogModalReadingTime"></span>
+                    </div>
+                </div>
+                <div class="blog-modal-image">
+                    <img src="" alt="" id="blogModalImage">
+                </div>
+                <div class="blog-modal-content-text" id="blogModalContent"></div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About</h3>
+                <p>A passionate 10th grade student dedicated to exploring the intersection of robotics, artificial intelligence, and ethical technology. I believe in creating solutions that make a positive impact on society.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="#about">About Me</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#blog">Blog</a> 
+            </div>
+            <div class="footer-section">
+                <h3>Connect</h3>
+                <a href="#">LinkedIn</a>
+                <a href="#">GitHub</a>
+                <a href="#">Twitter</a>
+                <a href="#">Email</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 John Anderson. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <div class="modal" id="projectModal">
+        <div class="modal-overlay" onclick="closeModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <div class="modal-body">
+                <div class="modal-image-container">
+                    <img src="" alt="Project Image" id="modalImage">
+                </div>
+                <div class="modal-info">
+                    <div class="modal-category" id="modalCategory"></div>
+                    <h2 id="modalTitle"></h2>
+                    <div class="modal-showcase">
+                        <h3>Project Showcase</h3>
+                        <div class="showcase-container">
+                            <button class="showcase-nav showcase-prev" onclick="scrollShowcase('prev')">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="15 18 9 12 15 6"></polyline>
+                                </svg>
+                            </button>
+                            <div class="showcase-gallery" id="showcaseGallery">
+                            </div>
+                            <button class="showcase-nav showcase-next" onclick="scrollShowcase('next')">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="9 18 15 12 9 6"></polyline>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <p id="modalDescription"></p>
+                    
+                    
+                    
+                    <div class="modal-details">
+                        <h3>Project Details</h3>
+                        <div id="modalDetailsList"></div>
+                    </div>
+                    
+                    <div class="modal-links">
+                        <h3>Links</h3>
+                        <div class="social-links" id="modalSocialLinks"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="./js/pengenpisah.js"></script>
+    <script src="./js/blog.js"></script>
+</body>
+</html>
